@@ -1,0 +1,10 @@
+{
+  "name": "Remix QuadCode Studio",
+  "description": "Four specialized AI agents collaborate to design, build, review, and optimize high-performance software systems seamlessly.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
